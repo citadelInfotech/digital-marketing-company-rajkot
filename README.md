@@ -2,7 +2,7 @@
 
 ## Overview
 
-Businesses today need a strong online presence to reach potential customers and build brand awareness. Choosing the right **digital marketing company in Rajkot** can help businesses improve their online visibility and connect with their target audience.
+Businesses today need a strong online presence to reach potential customers and build brand awareness. Choosing the right [**digital marketing company in Rajkot**](https://www.citadelinfotech.com/digital-marketing-company-rajkot/) can help businesses improve their online visibility and connect with their target audience.
 
 Citadel Infotech provides digital solutions to help businesses strengthen their online presence through effective marketing strategies.
 
